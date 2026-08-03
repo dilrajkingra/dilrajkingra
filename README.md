@@ -1,8 +1,8 @@
-### Hi, I'm Dilraj 👋
+### Hi, I'm Dilraj
 
 Full-stack & AI engineer building agentic apps, accessibility tech, and bare-metal projects. I like working across the stack, from custom pathfinding algorithms and multi-agent AI systems down to bare-metal firmware.
 
-#### 🚀 Featured Projects
+#### Featured Projects
 
 **[WayFindr](https://github.com/dilrajkingra/WayFindr)** — Accessibility-aware campus navigation app with custom A* routing profiles (wheelchair, visual-impairment, eco-friendly), JWT auth, and a social "buddy walk" feature.
 
@@ -16,7 +16,7 @@ Full-stack & AI engineer building agentic apps, accessibility tech, and bare-met
 
 **[Password-Manager](https://github.com/dilrajkingra/Password-Manager)** — Secure desktop password manager with encrypted vault storage and integrity checks.
 
-#### 🛠️ Tech Stack
+#### Tech Stack
 
 **Languages:** TypeScript, Python, Java, C
 
